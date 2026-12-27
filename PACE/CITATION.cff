@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, parser, or presentation materials in your research, please cite it as below."
+title: "PACE: Patch-induced Adjustment of Competitive Equilibrium — Replication Code and Presentation Slides"
+type: software
+authors:
+  - name: "HAO2HANG"
+date-released: 2026-12-27
+doi: 10.5281/zenodo.25681630
+repository-code: "https://github.com/HAO2HANG/SINE/tree/main/PACE"
+license: MIT
+keywords:
+  - game balance
+  - empirical game theory
+  - causal inference
+  - stacked event study
+  - market equilibrium spillovers
+  - MOBA

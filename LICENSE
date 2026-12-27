@@ -1,0 +1,15 @@
+This repository uses a dual license across all research project directories
+unless otherwise noted:
+
+1. Source Code (all scripts and code files):
+   Licensed under the MIT License. See `LICENSE-MIT` for full terms.
+
+2. Documentation, Presentation Slides, and Original Figures (`README.md` files,
+   slide decks, and original charts):
+   Licensed under the Creative Commons Attribution 4.0 International License
+   (CC BY 4.0). See `LICENSE-CC-BY-4.0` for terms.
+
+3. Third-Party Materials:
+   External trademarks, official announcements, and third-party datasets or
+   website assets referenced or fetched by scripts are NOT covered by the
+   licenses above and remain the property of their respective owners.

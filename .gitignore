@@ -1,0 +1,40 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Crawled raw data, derived panels, and local logs (do not commit third-party data)
+**/datas/csv/
+**/datas/raw/
+**/datas/raw_patch/
+**/datas/panel/
+**/datas/manifest.csv
+**/datas/patch_events.csv
+**/datas/patch_raw_descriptions.csv
+**/datas/*.log
+
+# Local webpage screenshots (excluded from public repo)
+**/raw_screenshots/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.nav
+*.snm
+*.vrb
+*.fls
+*.fdb_latexmk
+*.synctex.gz
